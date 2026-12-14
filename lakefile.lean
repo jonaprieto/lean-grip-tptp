@@ -7,7 +7,7 @@ package «tptp» where
 
 require grip from git
   "https://github.com/jonaprieto/lean-grip.git"
-  @ "v0.4.3"
+  @ "v0.4.4"
 
 @[default_target]
 lean_lib «TPTP» where
