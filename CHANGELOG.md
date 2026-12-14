@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.11 — 2026-12-14
+
+- Ship the standard Apache-2.0 license text so GitHub detects it.
+- Refresh grip to v0.4.4.
+
 ## 0.5.10 — 2026-11-20
 
 - Adopt Lean v4.36.0 and refresh Grip to v0.4.3.
